@@ -4,7 +4,7 @@ const { Before, After, BeforeStep, AfterStep, Status } = require('@cucumber/cucu
 const path = require('node:path');
 
 Before(async function () {
-    const browser = await playwright.chromium.launch({ headless: false });
+    const browser = await playwright.chromium.launch({ headless: true });
     const context = await browser.newContext();
     const page = await context.newPage();
     this.browser = browser;
