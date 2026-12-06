@@ -3,7 +3,7 @@ const {DashboardPage} = require('./DashboardPage');
 const {OrdersHistoryPage} = require('./OrdersHistoryPage');
 const {OrdersReviewPage} = require('./OrdersReviewPage');
 const {CartPage} = require('./CartPage');
-
+//Class to manage all the page objects and provide access to them
 class POManager
 {
 constructor(page)
