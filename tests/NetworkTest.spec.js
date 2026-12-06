@@ -1,5 +1,5 @@
 import { test, expect, request } from '@playwright/test';
-import { APIUtils } from '../utils/APIUtils.js';
+import { APIUtils } from '../Utils/APIUtils.js';
 
 const loginPayload = { userEmail: "Tusharpatil1@gmail.com", userPassword: "Niks@1234" };
 const orderPayload = { orders: [{ country: "India", productOrderedId: "6960eac0c941646b7a8b3e68" }] };
