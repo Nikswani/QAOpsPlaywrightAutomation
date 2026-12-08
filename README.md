@@ -1,3 +1,4 @@
+Framework architechture
 # QAOps Playwright Automation
 
 JavaScript automation for an ecommerce application using Playwright Test, Cucumber.js, and the Page Object Model. The repository includes UI tests, reusable API helpers and fixtures, test data, CI, and test reports.
