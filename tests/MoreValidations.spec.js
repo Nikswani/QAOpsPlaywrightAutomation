@@ -60,8 +60,8 @@ test("Screens & Visual comparison", async ({ page }) => {
         fullPage: true
     });
 });
-
-test("Visual", async ({ page }) => {
+//Commented out the visual test for Google as it may not be relevant to the current application under test
+/*test("Visual", async ({ page }) => {
     await page.goto("https://google.com", {
         waitUntil: "domcontentloaded"
     });
@@ -70,5 +70,5 @@ test("Visual", async ({ page }) => {
     const googleLogo = page.getByRole('img', { name: /Google/i });
     await expect(googleLogo).toBeVisible();
     await expect(googleLogo).toHaveScreenshot("google-logo.png");
-});
+});*/
 
